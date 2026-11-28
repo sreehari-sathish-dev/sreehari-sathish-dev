@@ -37,3 +37,4 @@ To become a skilled software developer by building real-world projects and learn
 ---
 
 *Learning by building. Improving one project at a time.*
+>Trying to be a non AI developer
