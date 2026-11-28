@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey, I'm Sreehari 👋
 
-<!--
-**sreehari-sathish-dev/sreehari-sathish-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Learning Python and building projects.
+
+🚀 Interested in backend development, automation and technology.
+
+### 🛠️ Currently Learning
+
+- Python
+- Problem Solving
+- Git & GitHub
+
+---
+
+### 📂 My Projects
+
+More projects coming soon!
+
+---
+
+### 🎯 My Goal
+
+To become a skilled software developer by building real-world projects and learning continuously.
+
+---
+
+*Learning by building. Improving one project at a time.*
