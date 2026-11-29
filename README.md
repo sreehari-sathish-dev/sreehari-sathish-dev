@@ -30,7 +30,7 @@
 
 A Python command-line application for managing student records.
 
-`Python` `Git` `GitHub`
+`Python` 
 
 <details>
 <summary>View project details</summary>
